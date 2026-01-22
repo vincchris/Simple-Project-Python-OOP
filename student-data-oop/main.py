@@ -1,3 +1,3 @@
 from DataStudent import StudentData
 
-StudentData.name()
+StudentData.tampilkan_data()

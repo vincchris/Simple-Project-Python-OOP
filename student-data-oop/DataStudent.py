@@ -5,8 +5,19 @@ class StudentData:
     self.student_id = student_id
     self.major = major
 
-  def name():
-    input_name = str(input("Input Name : "))
-    print("Name : ", input_name)
+  def tampilkan_data():
 
-  def 
+    student_data = []
+
+    while True:
+      name = input("Input Name : ")
+      student_id = input("Input Student Id : ")
+      major = input("Input Major : ")
+
+      with open('data.txt', 'w') as file:
+        student = StudentData(name, student_id, major)
+        student_data.append(student)
+
+
+      if input("Wanna Add Data? [y/n] ") != "y":
+        break
